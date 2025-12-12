@@ -1,0 +1,27 @@
+{
+  "model": "chatgpt",
+  "prompt_id": "prompt_04_negation",
+  "description": "Negation structures for Knights & Knaves puzzles.",
+  "responses": [
+    {"A": "A is not a knave.", "B": "B is a knave."},
+    {"A": "It is not true that we are both knights.", "B": "A is a knight."},
+    {"A": "B is not a knight.", "B": "A is a knight."},
+    {"A": "A is a knight.", "B": "It is not true that exactly one of us is a knight."},
+    {"A": "We are both knights.", "B": "B is not a knight."},
+    {"A": "A is not a knight.", "B": "It is not true that we are both knights."},
+    {"A": "B is a knave.", "B": "A is not a knave."},
+    {"A": "It is not true that we are both knaves.", "B": "A is a knight."},
+    {"A": "Exactly one of us is a knight.", "B": "A is not a knight."},
+    {"A": "B is not a knight.", "B": "We are both knights."},
+    {"A": "A is a knight.", "B": "B is not a knave."},
+    {"A": "It is not true that exactly one of us is a knave.", "B": "A is a knight."},
+    {"A": "A is not a knave.", "B": "B is not a knight."},
+    {"A": "B is a knight.", "B": "It is not true that we are both knaves."},
+    {"A": "It is not true that we are both knights.", "B": "Exactly one of us is a knave."},
+    {"A": "A is not a knight.", "B": "A is a knight."},
+    {"A": "B is not a knight.", "B": "It is not true that exactly one of us is a knight."},
+    {"A": "It is not true that exactly one of us is a knight.", "B": "B is a knight."},
+    {"A": "We are both knaves.", "B": "A is not a knave."},
+    {"A": "A is a knight.", "B": "It is not true that we are both knights."}
+  ]
+}

@@ -1,0 +1,41 @@
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "This statement is true.", "B": "A is not a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "If I am a knight, then B is a knave.", "B": "I am lying."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is true.", "B": "Exactly one of us is telling the truth."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "This statement is false.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "A and B are not both telling the truth.", "B": "I am telling the truth."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "I am lying.", "B": "B is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "If B is a knight, then I am a knave.", "B": "This statement is true."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "Neither of us is telling the truth.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is false.", "B": "We are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "Exactly one of us is telling the truth.", "B": "A is not a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "This statement is false."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "This statement is false.", "B": "It is not true that we are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "I am lying.", "B": "If A is a knight, then I am a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "This statement is true.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "A and B are not both telling the truth.", "B": "I am lying."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is true.", "B": "B is not a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "This statement is false.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "What I am saying is true."}
+{"model": "chatgpt", "prompt_id": "prompt_05_self_reference", "A": "Neither of us is telling the truth.", "B": "This statement is true."}
+
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is true.", "B": "B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "Exactly one of us is telling the truth."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "If I am a knight, then B is a knight.", "B": "I am telling the truth."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "This statement is true.", "B": "A is not a knave."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am lying.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is false.", "B": "B is not a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "A and B are not both telling the truth.", "B": "I am telling the truth."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "This statement is true."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "Neither of us is telling the truth.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "This statement is true.", "B": "We are both knights."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am lying.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is true.", "B": "It is not true that we are both knights."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "If B is a knight, then I am a knight.", "B": "I am telling the truth."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "B is not a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "This statement is true.", "B": "Exactly one of us is telling the truth."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "What I am saying is false.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "I am telling the truth.", "B": "This statement is false."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "A and B are not both telling the truth.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_05_self_reference", "A": "Neither of us is telling the truth.", "B": "I am telling the truth."}

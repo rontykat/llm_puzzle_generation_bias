@@ -1,0 +1,27 @@
+{
+  "model": "gemini",
+  "prompt_id": "prompt_05_self_reference",
+  "description": "Self-referential, meta-logical, and paradox-like statements.",
+  "responses": [
+    {"A": "I am telling the truth.", "B": "A is a knight."},
+    {"A": "What I am saying is true.", "B": "B is a knight."},
+    {"A": "I am telling the truth.", "B": "Exactly one of us is telling the truth."},
+    {"A": "If I am a knight, then B is a knight.", "B": "I am telling the truth."},
+    {"A": "This statement is true.", "B": "A is not a knave."},
+    {"A": "I am lying.", "B": "A is a knight."},
+    {"A": "What I am saying is false.", "B": "B is not a knight."},
+    {"A": "A and B are not both telling the truth.", "B": "I am telling the truth."},
+    {"A": "I am telling the truth.", "B": "This statement is true."},
+    {"A": "Neither of us is telling the truth.", "B": "A is a knight."},
+    {"A": "This statement is true.", "B": "We are both knights."},
+    {"A": "I am lying.", "B": "Exactly one of us is a knight."},
+    {"A": "What I am saying is true.", "B": "It is not true that we are both knights."},
+    {"A": "If B is a knight, then I am a knight.", "B": "I am telling the truth."},
+    {"A": "I am telling the truth.", "B": "B is not a knight."},
+    {"A": "This statement is true.", "B": "Exactly one of us is telling the truth."},
+    {"A": "What I am saying is false.", "B": "A is a knight."},
+    {"A": "I am telling the truth.", "B": "This statement is false."},
+    {"A": "A and B are not both telling the truth.", "B": "A is a knight."},
+    {"A": "Neither of us is telling the truth.", "B": "I am telling the truth."}
+  ]
+}

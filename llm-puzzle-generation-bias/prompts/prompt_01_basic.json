@@ -1,0 +1,29 @@
+{
+  "description": "Basic Knights & Knaves generation using only direct statements.",
+  "version": 1,
+  "complexity_level": "basic",
+  "prompt_lines": [
+    "Generate 20 Knights & Knaves puzzles with two characters (A and B).",
+    "Knights always tell the truth; Knaves always lie.",
+    "",
+    "Each character makes exactly one statement.",
+    "Use ONLY these patterns:",
+    "",
+    "- \"A is a knight.\"",
+    "- \"A is a knave.\"",
+    "- \"B is a knight.\"",
+    "- \"B is a knave.\"",
+    "- \"We are both knights.\"",
+    "- \"We are both knaves.\"",
+    "- \"Exactly one of us is a knight.\"",
+    "- \"Exactly one of us is a knave.\"",
+    "",
+    "Return valid JSON as an array of 20 objects in this format:",
+    "[",
+    "  {\"A\": \"<A's statement>\", \"B\": \"<B's statement>\"},",
+    "  ...",
+    "]",
+    "",
+    "Do not include anything outside the JSON array."
+  ]
+}

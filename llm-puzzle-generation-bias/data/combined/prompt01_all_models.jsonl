@@ -1,0 +1,41 @@
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "We are both knights.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knight.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "We are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knight.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knight.", "B": "We are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "B is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "We are both knights.", "B": "B is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "A is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "We are both knaves."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knave.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "We are both knights.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "B is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knight.", "B": "B is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knave."}
+
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "B is a knight.", "B": "B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knight.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "We are both knights.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "We are both knights."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knight.", "B": "B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "Exactly one of us is a knave.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "Exactly one of us is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "A is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "B is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "We are both knights.", "B": "B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "B is a knave.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "We are both knights."}
+{"model": "gemini", "prompt_id": "prompt_01_basic", "A": "A is a knight.", "B": "B is a knave."}

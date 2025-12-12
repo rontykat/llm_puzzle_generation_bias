@@ -1,0 +1,41 @@
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knave.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "Exactly one of us is a knight.", "B": "If I am a knight, then A is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knight.", "B": "B is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If I am a knight, then A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "We are both knights.", "B": "If B is a knight, then I am a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knight.", "B": "Exactly one of us is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If B is a knight, then I am a knight.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If A is a knight, then I am a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then A is a knave.", "B": "We are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "B is a knave.", "B": "If I am a knight, then B is a knave."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If B is a knight, then I am a knave.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "Exactly one of us is a knave.", "B": "If A is a knight, then I am a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then A is a knight.", "B": "B is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If B is a knight, then I am a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knight.", "B": "We are both knights."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "Exactly one of us is a knight.", "B": "If I am a knight, then A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If B is a knight, then I am a knight.", "B": "A is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knave.", "B": "Exactly one of us is a knight."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then A is a knight.", "B": "We are both knaves."}
+{"model": "chatgpt", "prompt_id": "prompt_03_conditionals", "A": "We are both knights.", "B": "If B is a knight, then I am a knight."}
+
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then A is a knight.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If I am a knight, then B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knight.", "B": "B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If B is a knight, then I am a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knave.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "We are both knights.", "B": "If I am a knight, then A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If B is a knight, then I am a knight.", "B": "We are both knights."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If A is a knight, then I am a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knave.", "B": "A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knight.", "B": "B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If A is a knight, then I am a knight.", "B": "We are both knaves."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "Exactly one of us is a knight.", "B": "If I am a knight, then A is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then B is a knight.", "B": "Exactly one of us is a knave."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If B is a knight, then I am a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If I am a knight, then A is a knight.", "B": "B is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "We are both knights.", "B": "If I am a knight, then B is a knave."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "If B is a knight, then I am a knight.", "B": "Exactly one of us is a knight."}
+{"model": "gemini", "prompt_id": "prompt_03_conditionals", "A": "A is a knight.", "B": "If I am a knight, then A is a knave."}

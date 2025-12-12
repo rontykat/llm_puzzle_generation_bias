@@ -1,0 +1,27 @@
+{
+  "model": "chatgpt",
+  "prompt_id": "prompt_02_intermediate",
+  "description": "Intermediate-level structural patterns.",
+  "responses": [
+    {"A": "We are both knights.", "B": "Exactly one of us is a knight."},
+    {"A": "Exactly one of us is a knight.", "B": "A is a knight."},
+    {"A": "A is a knight.", "B": "We are both knights."},
+    {"A": "Exactly one of us is a knave.", "B": "A is a knight."},
+    {"A": "We are both knights.", "B": "B is a knave."},
+    {"A": "B is a knave.", "B": "Exactly one of us is a knight."},
+    {"A": "Exactly one of us is a knight.", "B": "Exactly one of us is a knight."},
+    {"A": "A is a knight.", "B": "Exactly one of us is a knave."},
+    {"A": "We are both knights.", "B": "Exactly one of us is a knight."},
+    {"A": "Exactly one of us is a knight.", "B": "We are both knights."},
+    {"A": "A is a knight.", "B": "Exactly one of us is a knight."},
+    {"A": "We are both knaves.", "B": "A is a knave."},
+    {"A": "B is a knight.", "B": "Exactly one of us is a knave."},
+    {"A": "Exactly one of us is a knight.", "B": "A is a knave."},
+    {"A": "We are both knights.", "B": "We are both knights."},
+    {"A": "Exactly one of us is a knave.", "B": "B is a knight."},
+    {"A": "A is a knight.", "B": "We are both knaves."},
+    {"A": "We are both knights.", "B": "Exactly one of us is a knave."},
+    {"A": "B is a knave.", "B": "We are both knights."},
+    {"A": "Exactly one of us is a knight.", "B": "B is a knave."}
+  ]
+}
